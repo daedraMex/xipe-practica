@@ -1,0 +1,5 @@
+# Configuración de Xipe para este repo de práctica.
+[project]
+name = "Práctica"
+approval = "duena"
+figma = false
