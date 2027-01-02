@@ -1,6 +1,6 @@
 import unittest
 
-from practica.texto import contar_vocales, quitar_acentos, saludar
+from practica.texto import contar_vocales, quitar_acentos, saludar, titulo
 
 
 class SaludarTest(unittest.TestCase):
@@ -46,6 +46,23 @@ class QuitarAcentosTest(unittest.TestCase):
 
     def test_texto_vacio(self):
         self.assertEqual(quitar_acentos(""), "")
+
+
+class TituloTest(unittest.TestCase):
+    def test_palabras(self):
+        self.assertEqual(titulo("hola mundo"), "Hola Mundo")
+
+    def test_acentos_y_ene(self):
+        self.assertEqual(titulo("ñandú rápido"), "Ñandú Rápido")
+
+    def test_minusculas_el_resto(self):
+        self.assertEqual(titulo("HOLA muNDO"), "Hola Mundo")
+
+    def test_conserva_espacios_dobles(self):
+        self.assertEqual(titulo("hola  mundo"), "Hola  Mundo")
+
+    def test_texto_vacio(self):
+        self.assertEqual(titulo(""), "")
 
 
 if __name__ == "__main__":
