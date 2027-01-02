@@ -11,9 +11,9 @@ permissions: {}
 jobs:
   cocina:
     # Fijado a un commit de Xipe; xipe_ref debe ser el mismo commit.
-    uses: daedraMex/xipe/.github/workflows/cocina.yml@44ee72248cb562f1beb6c6fcc9ab7fcef920d48d
+    uses: daedraMex/xipe/.github/workflows/cocina.yml@30e39489ba9e8cf7762d47161305a7680c735968
     with:
-      xipe_ref: 44ee72248cb562f1beb6c6fcc9ab7fcef920d48d
+      xipe_ref: 30e39489ba9e8cf7762d47161305a7680c735968
     secrets: inherit
     permissions:
       contents: read
